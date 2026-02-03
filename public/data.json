@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Login page not loading",
+    "description": "Users report a blank screen when accessing the login page on mobile devices.",
+    "customer": "Alice",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "1/18/2026"
+  },
+  {
+    "id": 2,
+    "title": "Payment gateway timeout",
+    "description": "Checkout fails intermittently due to timeout errors from the payment provider.",
+    "customer": "Bob",
+    "priority": "LOW",
+    "status": "In Progress",
+    "createdAt": "1/19/2026"
+  },
+  {
+    "id": 3,
+    "title": "UI misalignment on dashboard",
+    "description": "Dashboard cards overlap on smaller screen sizes below 1024px width.",
+    "customer": "Charlie",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "1/20/2026"
+  },
+  {
+    "id": 4,
+    "title": "Email notifications not sent",
+    "description": "System does not send email notifications after ticket status updates.",
+    "customer": "Diana",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "1/21/2026"
+  },
+  {
+    "id": 5,
+    "title": "Slow report generation",
+    "description": "Monthly reports take over two minutes to generate for large datasets.",
+    "customer": "Ethan",
+    "priority": "LOW",
+    "status": "Open",
+    "createdAt": "1/22/2026"
+  },
+  {
+    "id": 6,
+    "title": "Password reset email delayed",
+    "description": "Password reset emails are delayed by up to 15 minutes during peak hours.",
+    "customer": "Fiona",
+    "priority": "MEDIUM",
+    "status": "In Progress",
+    "createdAt": "1/23/2026"
+  },
+  {
+    "id": 7,
+    "title": "Search results inaccurate",
+    "description": "Search returns irrelevant results when filtering by date range.",
+    "customer": "George",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "1/24/2026"
+  },
+  {
+    "id": 8,
+    "title": "User session expires early",
+    "description": "Active user sessions expire before the configured timeout period.",
+    "customer": "Hannah",
+    "priority": "LOW",
+    "status": "In Progress",
+    "createdAt": "1/25/2026"
+  },
+  {
+    "id": 9,
+    "title": "Exported CSV corrupted",
+    "description": "CSV exports contain broken encoding for non English characters.",
+    "customer": "Ian",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "1/26/2026"
+  },
+  {
+    "id": 10,
+    "title": "Role permissions not updating",
+    "description": "Changes to user role permissions do not take effect immediately.",
+    "customer": "Julia",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "1/27/2026"
+  }
+]
