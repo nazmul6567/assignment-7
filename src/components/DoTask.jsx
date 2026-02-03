@@ -1,8 +1,11 @@
+import { toast } from "react-toastify";
+
 const DoTask = ({ taskCart, completedTask, setCompletedTask, setSelectedCart, selectedCart, setCarts  }) => {
   
   
   const handleResolve = (taskCart) => {
-    setCompletedTask([...completedTask, taskCart]);   
+    setCompletedTask([...completedTask, taskCart]);  
+    toast('✅ Task Completed')
   };
   const handleRemove = (taskCart) => {
     const filteredCart= selectedCart.filter(item => item.title !== taskCart.title)
